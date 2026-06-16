@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mundo de los Números</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="fondo-animado"></div>
+
+<a href="/" class="btn-volver">⬅ Volver</a>
+
+<h1>🌟 Mundo de los Números</h1>
+
+<div class="contenedor-mundo">
+
+    <div class="card-mundo">
+
+        <h2 id="titulo">¿Qué son los números?</h2>
+
+        <div id="imagen" class="imagen-mundo">
+            🍎 🍎 🍎
+        </div>
+
+        <div id="texto" class="texto-mundo">
+            Los números nos ayudan a contar cosas.
+        </div>
+
+        <button onclick="hablar()" class="btn-responder">
+            🔊 Escuchar
+        </button>
+
+    </div>
+
+    <div class="navegacion">
+
+        <button onclick="anterior()"
+        class="btn-responder">
+            ⬅ Anterior
+        </button>
+
+        <span id="contador">
+            1 / 4
+        </span>
+
+        <button onclick="siguiente()"
+        class="btn-responder">
+            Siguiente ➡
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='mundo_numeros.js') }}"></script>
+
+</body>
+</html>
